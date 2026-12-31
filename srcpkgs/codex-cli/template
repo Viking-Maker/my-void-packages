@@ -9,7 +9,7 @@
 #   XBPS_MASTERDIR=/home/hermes/void-packages/masterdir-x86_64 \
 #     XBPS_HOSTDIR=/home/hermes/void-packages/hostdir ./xbps-src -j6 pkg codex-cli
 pkgname=codex-cli
-version=0.160.0
+version=0.180.0
 revision=1
 archs="x86_64"
 build_style=cargo
@@ -23,9 +23,9 @@ homepage="https://github.com/openai/codex"
 changelog="https://github.com/openai/codex/releases"
 
 distfiles="https://github.com/openai/codex/archive/refs/tags/rust-v${version}.tar.gz"
-checksum="e9ba182239bb984f1d24a57c8b3abb3da127e0a108e5f17d7a9038688cf4369c"
+checksum=fe7c2c5b7f594c902a23098c88529020372ad0f48227b2a01c16a15c7a6d115d
 
-# The tag archive extracts to codex-rust-v0.160.0/ and the cargo workspace
+# The tag archive extracts to codex-rust-v0.180.0/ and the cargo workspace
 # (and the 'codex' binary crate) lives in the codex-rs/ subdirectory; flatten
 # it so cargo finds Cargo.toml at the wrksrc root.
 post_extract() {

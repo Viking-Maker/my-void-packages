@@ -2,7 +2,7 @@
 # Pre-built musl (static-pie) binary of OpenAI's Codex CLI from the official
 # GitHub release. Source build: see srcpkgs/codex-cli (cargo).
 pkgname=codex-cli-bin
-version=0.160.0
+version=0.180.0
 revision=1
 archs="x86_64"
 build_style=fetch
@@ -15,7 +15,7 @@ changelog="https://github.com/openai/codex/releases"
 
 distfiles="https://github.com/openai/codex/releases/download/rust-v${version}/codex-x86_64-unknown-linux-musl.tar.gz
  https://raw.githubusercontent.com/openai/codex/rust-v${version}/LICENSE"
-checksum="306865417d4ee7a927785852910a527f41e1e159add390ac5ae3accb67d44a13
+checksum="5e71d014a798f154f0bf569f7b3b580b6506ddc3981fadbe8c7947c9bb8ea008
  d17f227e4df5da1600391338865ce0f3055211760a36688f816941d58232d8dc"
 
 # Pre-built binary is already stripped, statically linked (musl) and PIE; keep as-is.

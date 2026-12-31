@@ -6,7 +6,7 @@
 # and runs on Void Linux out-of-the-box.
 
 pkgname=OrcaSlicer-bin
-version=2.4.2
+version=2.5.5
 revision=1
 
 archs="x86_64"
@@ -21,7 +21,7 @@ changelog="https://github.com/OrcaSlicer/OrcaSlicer/releases"
 
 # Upstream AppImage release (Ubuntu 24.04 build tested on Void Linux)
 distfiles="https://github.com/OrcaSlicer/OrcaSlicer/releases/download/v${version}/OrcaSlicer_Linux_AppImage_Ubuntu2404_V${version}.AppImage"
-checksum="d12fb8c8eac1aecd2dfb6377acd48f994f8fa439ed5292fa532dd82880f029fd"
+checksum=9b54233d2d9bea7f670a5a80db4b4c27c8368e9f07950832caf476ea811586d6
 
 post_extract() {
 	# Rename AppImage for predictable filename

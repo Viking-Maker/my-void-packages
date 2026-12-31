@@ -1,6 +1,6 @@
 # Template file for 'pass-secret-service'
 pkgname=pass-secret-service
-version=0.7.1
+version=0.7.2
 revision=1
 build_style=cargo
 hostmakedepends="cargo"
@@ -11,4 +11,4 @@ maintainer="Viking Maker <vikingmaker@outlook.com>"
 license="GPL-3.0-only"
 homepage="https://github.com/grimsteel/pass-secret-service"
 distfiles="https://github.com/grimsteel/pass-secret-service/archive/refs/tags/v${version}.tar.gz"
-checksum=59cb7013edba81ac209c5ab077fa39bb48f3efa0a5ee8594a5b82a9858e2d9c5
+checksum=05b2d02a6f466d956773e5d2d7f2c38c1daa4ae393b1a74a536e87e3b184777a

@@ -1,6 +1,6 @@
 # Template file for 'dmd'
 pkgname=dmd
-version=2.113.0
+version=2.114.0
 revision=1
 create_wrksrc=yes
 hostmakedepends="dmd2.091 which"
@@ -14,9 +14,9 @@ distfiles="
  https://github.com/dlang/dmd/archive/refs/tags/v${version}.tar.gz>dmd-${version}.tar.gz
  https://github.com/dlang/phobos/archive/v${version}.tar.gz>phobos-${version}.tar.gz
  http://downloads.dlang.org/releases/2.x/${version}/dmd.${version}.linux.tar.xz"
-checksum="2d1d39388c2afa72859d22aec1f005a969163b9463a5e0e6743ac187aedb4c8d
- df0c7cf6b162debade3921b424546be94ae9e1e6c3940283587016454853353a
- b342ab8bd40cc0c46407692b31d7cd69661ff01da686234f426949e881727294"
+checksum="54f1a8528dba28eebe7d2b69c19ebf76410a03432655a0713d2a1d7acb78fab0
+ c02e654d57059547d3ccc41b4e2bb8d0ba0fad4604c67632259983bcdfdffdaf
+ 9bf481ccf099e56d2acbde45fdcab8bcad86d7e134ad1fd1faa8e00b807e13e9"
 conf_files="/etc/dmd.conf"
 provides="d-compiler-${version}_${revision}"
 conflicts="dmd-bootstrap dmd2.081 dmd2.091"
